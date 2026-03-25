@@ -3,7 +3,7 @@
 Author: Alexandra Pindrochova
 
 ![docs](https://img.shields.io/badge/docs-product_documentation-blue)
-[![live](https://img.shields.io/badge/live-github_pages-brightgreen)](https://lexieontherun.github.io/smartbear-ai-testing-docs/)
+[![Live Docs](https://img.shields.io/badge/live-view_site-brightgreen)](https://lexieontherun.github.io/smartbear-ai-testing-docs/)
 ![markdown](https://img.shields.io/badge/format-markdown-lightgrey)
 ![workflow](https://img.shields.io/badge/workflow-docs_as_code-orange)
 
@@ -22,9 +22,9 @@ The project recreates a product documentation page in Markdown and is structured
 
 ```text
 smartbear-ai-testing-docs/
-├── assets/
-│   └── images/
 ├── docs/
 │   ├── index.md
-│   └── generate-tests-with-smartbear-ai.md
-└── README.md
+│   ├── generate-tests-with-smartbear-ai.md
+│   └── assets/
+│       └── images/
+├── README.md
