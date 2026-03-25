@@ -1,16 +1,12 @@
 ---
-title: SmartBear AI Testing Docs
-description: Documentation sample for AI-assisted API test generation in ReadyAPI.
+title: Home
+nav_order: 1
 ---
 
 # SmartBear AI Testing Docs
 
-This repository contains a documentation sample based on a ReadyAPI help page for SmartBear AI.
+Welcome to the documentation sample for SmartBear AI test generation in ReadyAPI.
 
 ## Guides
 
 - [Generate Tests with SmartBear AI](generate-tests-with-smartbear-ai.md)
-
-## Assets
-
-- Reference screenshot stored in `assets/images/`

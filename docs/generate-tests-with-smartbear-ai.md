@@ -1,6 +1,7 @@
 ---
 title: Generate Tests with SmartBear AI
 description: Learn how to generate API test cases using SmartBear AI in ReadyAPI.
+nav_order: 2
 ---
 
 # Generate Tests with SmartBear AI [Beta]
@@ -57,7 +58,7 @@ To create a test case with SmartBear AI:
 7. Run the generated test case.
 8. Share feedback or report issues.
 
-![SmartBear AI generate test dialog in ReadyAPI](../assets/images/smartbear-ai-generate-test-dialog.png)
+![SmartBear AI generate test dialog in ReadyAPI](/assets/images/smartbear-ai-generate-test-dialog.png)
 
 *Generate Tests with SmartBear AI dialog in ReadyAPI*
 
@@ -107,7 +108,7 @@ After you complete the inputs, generate the test case. SmartBear AI creates test
 
 The generated test case is added to the project workspace under **Functional Tests**. If needed, ReadyAPI creates a new project and adds an **AI-generated Test Suite** that contains the generated test case.
 
-![ReadyAPI project navigator showing generated test case](../assets/images/readyapi-project-navigator.png)
+![ReadyAPI project navigator showing generated test case](/assets/images/readyapi-project-navigator.png)
 
 *Generated test case displayed in the ReadyAPI project navigator*
 

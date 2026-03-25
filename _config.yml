@@ -1,0 +1,9 @@
+title: SmartBear AI Test Generation Docs
+description: Documentation sample for AI-assisted API testing in ReadyAPI
+theme: just-the-docs
+
+url: https://your-username.github.io
+baseurl: /smartbear-ai-testing-docs
+
+nav_enabled: true
+search_enabled: true

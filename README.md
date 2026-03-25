@@ -1,17 +1,30 @@
-# smartbear-ai-testing-docs
+# SmartBear AI Test Generation Documentation
 
-Documentation sample that recreates a product help page in clean Markdown and publishes it with GitHub Pages.
+Author: Alexandra Pindrochova
 
-## Live documentation
+![docs](https://img.shields.io/badge/docs-product_documentation-blue)
+[![live](https://img.shields.io/badge/live-github_pages-brightgreen)](https://lexieontherun.github.io/smartbear-ai-testing-docs/)
+![markdown](https://img.shields.io/badge/format-markdown-lightgrey)
+![workflow](https://img.shields.io/badge/workflow-docs_as_code-orange)
 
-Published from the `/docs` folder using GitHub Pages.
+## Overview
 
-## Included page
+This repository contains a documentation sample for the **Generate Tests with SmartBear AI [Beta]** feature in **ReadyAPI**.
 
-- Generate Tests with SmartBear AI
+The project recreates a product documentation page in Markdown and is structured for publishing with GitHub Pages. It demonstrates task-based writing, screenshot integration, and docs-as-code workflow practices.
+
+## Contents
+
+- [Documentation home](docs/index.md)
+- [Generate Tests with SmartBear AI](docs/generate-tests-with-smartbear-ai.md)
 
 ## Repository structure
 
-- `docs/` — published documentation pages
-- `assets/images/` — screenshots and supporting images
-- `README.md` — repository overview
+```text
+smartbear-ai-testing-docs/
+├── assets/
+│   └── images/
+├── docs/
+│   ├── index.md
+│   └── generate-tests-with-smartbear-ai.md
+└── README.md
